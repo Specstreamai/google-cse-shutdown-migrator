@@ -118,6 +118,8 @@ The job fails while any Google Custom Search endpoint is left in the code.
 * Search API reference: [specstream.ai/search-api](https://specstream.ai/search-api)
 * Link Graph API (authority, backlinks, anchors): [specstream.ai/backlinks-api](https://specstream.ai/backlinks-api)
 * Pricing: [specstream.ai/pricing](https://specstream.ai/pricing)
+* What each search reply costs your model in tokens: [specstream.ai/tools/token-tax-calculator](https://specstream.ai/tools/token-tax-calculator)
+* $49 once for 80,000 fast searches that never expire: [specstream.ai/deals](https://specstream.ai/deals)
 
 ## Free tools and the MCP server
 
