@@ -1,5 +1,7 @@
 # Google Custom Search shutdown migrator
 
+[![SpecStream Authority](https://api.specstream.ai/v1/badge/authority?domain=specstream.ai)](https://specstream.ai/tools/backlink-checker?domain=specstream.ai)
+
 Google ends the Custom Search JSON API for existing customers on **January 1, 2027**. After that date every call to `www.googleapis.com/customsearch/v1` stops answering.
 
 This tool finds those calls in your codebase, shows the exact diff, and with `--apply` moves them to [SpecStream](https://specstream.ai/tools/google-cse-migrator), which answers the same request in Google's own response shape. Your parsing code stays as it is: `items[]`, `items[].link`, `title`, `snippet`, `displayLink`, `searchInformation.totalResults` and `queries.nextPage` all come back where your code already reads them.
