@@ -1,0 +1,15 @@
+{
+  "name": "@specstream/google-cse-migrator",
+  "version": "1.0.0",
+  "description": "Find Google Custom Search JSON API calls before the January 1, 2027 shutdown and move them to a drop in endpoint that returns the same JSON.",
+  "type": "module",
+  "bin": { "google-cse-migrator": "migrate-cse.mjs" },
+  "files": ["migrate-cse.mjs", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["google-custom-search", "customsearch", "google-cse", "custom-search-json-api", "programmable-search-engine", "googleapis", "search-api", "migration", "codemod", "specstream"],
+  "homepage": "https://specstream.ai/tools/google-cse-migrator",
+  "repository": { "type": "git", "url": "git+https://github.com/Specstreamai/google-cse-shutdown-migrator.git" },
+  "bugs": { "url": "https://github.com/Specstreamai/google-cse-shutdown-migrator/issues" },
+  "author": "SpecStream <support@specstream.ai> (https://specstream.ai)",
+  "license": "MIT"
+}

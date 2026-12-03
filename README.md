@@ -6,9 +6,23 @@ Google ends the Custom Search JSON API for existing customers on **January 1, 20
 
 This tool finds those calls in your codebase, shows the exact diff, and with `--apply` moves them to [SpecStream](https://specstream.ai/tools/google-cse-migrator), which answers the same request in Google's own response shape. Your parsing code stays as it is: `items[]`, `items[].link`, `title`, `snippet`, `displayLink`, `searchInformation.totalResults` and `queries.nextPage` all come back where your code already reads them.
 
-One Python file and one Node.js file. No dependencies, no install, no network calls.
+No dependencies and no network calls. Install it from PyPI or npm, or run the single file from a clone.
 
-## Run it
+## Install
+
+```bash
+pipx install google-cse-migrator          # or: pip install google-cse-migrator
+cd your-project
+google-cse-migrator .                     # dry run: lists every call and prints the diff
+google-cse-migrator . --apply             # rewrite the endpoint URLs in place
+google-cse-migrator . --json              # JSON report for CI
+
+npx @specstream/google-cse-migrator .     # the same tool on Node.js 18+, nothing to install
+```
+
+PyPI: [google-cse-migrator](https://pypi.org/project/google-cse-migrator/). npm: [@specstream/google-cse-migrator](https://www.npmjs.com/package/@specstream/google-cse-migrator).
+
+## Run it from a clone
 
 ```bash
 git clone https://github.com/Specstreamai/google-cse-shutdown-migrator
@@ -97,6 +111,13 @@ The full shutdown timeline and the field by field comparison: **https://specstre
 ```
 
 The job fails while any Google Custom Search endpoint is left in the code.
+
+## Links
+
+* Drop in endpoint, tried in the browser: [specstream.ai/tools/google-cse-migrator](https://specstream.ai/tools/google-cse-migrator)
+* Search API reference: [specstream.ai/search-api](https://specstream.ai/search-api)
+* Link Graph API (authority, backlinks, anchors): [specstream.ai/backlinks-api](https://specstream.ai/backlinks-api)
+* Pricing: [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## Free tools and the MCP server
 
